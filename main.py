@@ -3,7 +3,7 @@ import os
 import time
 import requests
 
-TOKEN = os.getenv("TELEGRAM_BOT_TOKEN")
+TOKEN = os.getenv("TELEGRAM_BOT_TOKEN", "").strip()
 
 if not TOKEN:
     raise RuntimeError("TELEGRAM_BOT_TOKEN is not configured")
